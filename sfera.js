@@ -168,7 +168,7 @@
   function apri(i, bottone) {
     daDove = bottone || null; sfera.hidden = false; document.body.style.overflow = 'hidden';
     if (!prepara()) { stato.textContent = 'Questo browser non mostra le foto sferiche'; return; }
-    segna(segno(FOTO[i])); aiuto.classList.remove('via'); setTimeout(() => aiuto.classList.add('via'), 4000);
+    segna(segno(FOTO[i])); aiuto.textContent = dito ? 'Trascina la foto con un dito' : 'Trascina la foto con il mouse'; aiuto.classList.remove('via');   // resta finche' non la si tocca
     tela.focus({ preventScroll: true }); mostra(i);
     if (dito) schermoIntero(true);
   }
